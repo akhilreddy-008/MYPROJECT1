@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Nearby Places</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="hero">
+    <h1>Smart Nearby <span>Places</span> Recommender</h1>
+    <p>Render-ready futuristic UI</p>
+  </div>
+
+  <div class="panel">
+    <div class="moods" id="moodGrid">
+      <button class="mood active" data-mood="study">Study</button>
+      <button class="mood" data-mood="date">Date</button>
+      <button class="mood" data-mood="quick_bite">Quick Bite</button>
+      <button class="mood" data-mood="relax">Relax</button>
+      <button class="mood" data-mood="work">Work</button>
+      <button class="mood" data-mood="family">Family</button>
+    </div>
+    <div class="row">
+      <button id="findBtn">Find Places</button>
+      <button id="demoBtn">Use Demo Location</button>
+    </div>
+    <div id="status">Ready.</div>
+  </div>
+
+  <div id="results" class="grid"></div>
+
+  <template id="cardTemplate">
+    <div class="card">
+      <img class="img" alt="place">
+      <div class="content">
+        <h3 class="name"></h3>
+        <p class="desc"></p>
+        <p class="meta"></p>
+        <div class="row">
+          <a class="nav" target="_blank">Navigate</a>
+          <button class="open">Open Card</button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
